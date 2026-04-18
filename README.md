@@ -23,8 +23,8 @@ Users can capture from webcam or upload images, add stickers, and share creation
 ## Quick Start (Docker)
 
 ```bash
-git clone <your-repo-url>
-cd LastCama
+git clone https://github.com/Kheireddine-Anas/Camagru
+cd Camagru
 cp .env.example .env
 docker compose up -d --build
 ```
