@@ -1,0 +1,27 @@
+# Git files
+.git
+.gitignore
+
+# Documentation
+*.md
+instructions/
+
+# IDE files
+.vscode
+.idea
+
+# Node modules (if any)
+node_modules/
+
+# Log files
+*.log
+email_log.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*~

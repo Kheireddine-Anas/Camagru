@@ -1,0 +1,21 @@
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# User uploads
+uploads/
+public/uploads/
+
+# Temporary files
+*.tmp
+*.log
+
+# Dependencies
+node_modules/
+vendor/
